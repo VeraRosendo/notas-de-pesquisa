@@ -1,3 +1,8 @@
+## 2026-12-03
+### Alterado
+- index.html: título e og:title trocam o travessão por barra vertical ("Notas de Pesquisa | Manuela Havena Rosendo Lopes")
+- index.html: etiquetas complementares de prévia (og:site_name, og:locale, og:image:secure_url, og:image:type, og:image:width, og:image:height, og:image:alt) para ajudar o WhatsApp a montar o cartão
+
 ## 2026-09-27
 ### Adicionado
 - Conexão pessoal da Manu com o Congresso FIEPS (divulgadora oficial, edição 2021)
