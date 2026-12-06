@@ -12,6 +12,13 @@ Todas as mudanças relevantes deste site são registradas aqui, da mais recente 
 ## [Não lançado]
 - (mudanças em andamento entram aqui até serem publicadas)
 
+## 2026-12-06 (fotos e balança)
+### Adicionado
+- Fotos da Manuela no laboratório do NUPEM/UFES em sobre.html e fisiologia.html (img/manuela-laboratorio-1 e -2, em JPG e WebP), legenda "A pesquisadora no laboratório do NUPEM", classe .foto-pagina em style.css
+- Ilustração de balança no banner e no card do guia de emagrecimento (classes .article-banner--ilustra e .thumb-ilustra)
+### Alterado
+- sobre.html: travessões substituídos por parênteses e dois-pontos
+
 ## 2026-12-06 (correções)
 ### Corrigido
 - css/style.css: voltaram os dois estilos do rodapé dos quadros de mito ("Este mito integra" em destaque e a parte do site em tom discreto), que tinham ficado de fora do arquivo publicado

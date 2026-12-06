@@ -1038,3 +1038,8 @@ a:focus-visible, button:focus-visible {
 }
 .mito-aprofundar strong { color: var(--ink); font-weight: 700; }
 .mito-secao { color: var(--ink-faint); font-weight: 400; font-size: 0.82rem; white-space: nowrap; }
+
+/* Fotografias da Manuela nas páginas (Sobre, Fisiologia) */
+.foto-pagina { margin: 1.2rem 0 1.6rem; }
+.foto-pagina img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.foto-pagina figcaption { margin-top: 0.55rem; font-size: 0.85rem; color: var(--ink-soft); text-align: left; }
