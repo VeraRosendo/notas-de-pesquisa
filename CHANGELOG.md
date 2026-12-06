@@ -12,6 +12,10 @@ Todas as mudanças relevantes deste site são registradas aqui, da mais recente 
 ## [Não lançado]
 - (mudanças em andamento entram aqui até serem publicadas)
 
+## 2026-12-06 (revisão de pontuação)
+### Alterado
+- Travessões trocados por vírgula, dois-pontos, ponto, ponto e vírgula ou parênteses, conforme a frase, em 9 resumos de artigos (pasta artigos/) e na página inicial; o site não tem mais travessões
+
 ## 2026-12-06 (pilar Emagrecimento e cabeçalho)
 ### Adicionado
 - Novo pilar "Emagrecimento" (emagrecimento.html), com o lema "Saúde em primeiro lugar", quatro temas (Corpo, treino e medicamentos; Crianças e adolescentes; Opinião; Mitos) e cor própria (--c-ema, azul #2f7fb5)
