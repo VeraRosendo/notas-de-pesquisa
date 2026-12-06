@@ -12,6 +12,10 @@ Todas as mudanças relevantes deste site são registradas aqui, da mais recente 
 ## [Não lançado]
 - (mudanças em andamento entram aqui até serem publicadas)
 
+## 2026-12-06 (Mapa do site no rodapé)
+### Alterado
+- "Mapa do site" sai do cabeçalho e passa para o rodapé de todas as páginas (o mapa continua na página inicial, em index.html#menu-topo)
+
 ## 2026-12-06 (Artigos no cabeçalho)
 ### Adicionado
 - Item "Artigos" no início do cabeçalho de todas as páginas (leva a index.html#artigos), com menu suspenso dos 10 artigos da Manuela por tema

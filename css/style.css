@@ -1093,3 +1093,8 @@ a:focus-visible, button:focus-visible {
 .brand { white-space: nowrap; flex-shrink: 0; }
 .site-head-right .nav-suspenso + .nav-suspenso, .site-head-right .nav-suspenso + .nav-link { margin-left: -4px; }
 @media (max-width: 1100px) { .site-head-right { flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; } }
+
+/* Link do Mapa do site no rodapé */
+footer.site p.footer-nav { margin-bottom: 10px; }
+footer.site p.footer-nav a { font-weight: 700; color: var(--ink-soft); border-bottom: 1px solid currentColor; }
+footer.site p.footer-nav a:hover { color: var(--ink); }
