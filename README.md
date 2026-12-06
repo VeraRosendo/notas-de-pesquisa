@@ -10,6 +10,7 @@ artigos/*.html           → cada artigo
 css/style.css            → estilo compartilhado
 guias/*.html             → cada guia prático
 fisiologia/*.html        → textos de Fisiologia do Exercício
+populacoes-especiais/*.html → textos por população (idosos, crianças, gestantes, PcD, doenças crônicas)
 mitos.html               → catálogo de mitos
 js/mapa-dados.js         → estrutura do site (fonte única do mapa, da trilha e dos menus suspensos)
 js/mapa.js               → monta o mapa, a trilha, o "Nesta página" e os menus suspensos
@@ -52,6 +53,7 @@ Lacunas identificadas no mapeamento de 27/09/2026, a priorizar com os dados do G
 - Progressão de treino: periodização, controle de intensidade, dor muscular tardia, retorno após pausa, prevenção de lesões
 - Síntese do Guia de Atividade Física para a População Brasileira (Ministério da Saúde, 2021)
 - Trilhas por perfil na página inicial ("Estou começando", "Tenho mais de 60 anos", "Estou gestante", "Sou profissional ou estudante de EF")
+- Populações Especiais: pilar criado em 06/12/2026 (populacoes-especiais.html); primeiro texto publicado, sobre idosos. Próximos temas a desenvolver: crianças e adolescentes, pessoas com deficiência, pessoas com doenças crônicas (diabetes, hipertensão, obesidade), gestantes (cruzar com o artigo já existente sobre treinamento resistido na gestação)
 
 ## Como acrescentar um texto novo ao mapa
 

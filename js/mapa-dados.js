@@ -380,6 +380,26 @@ var SITE_MAPA = [
     ]
   },
   {
+    "id": "populacoes-especiais",
+    "titulo": "Populações Especiais",
+    "pagina": "populacoes-especiais.html",
+    "cor": "#6b5b95",
+    "descricao": "Idosos, crianças e adolescentes, gestantes, pessoas com deficiência e pessoas com doenças crônicas pedem um olhar diferenciado na atividade física. Aqui, o que a ciência mostra, grupo por grupo.",
+    "temas": [
+      {
+        "titulo": "Idosos",
+        "ancora": "populacoes-especiais.html#tema-idosos",
+        "cor": "#6b5b95",
+        "itens": [
+          {
+            "titulo": "Força e equilíbrio depois dos 60: quatro grupos musculares que sustentam a autonomia no dia a dia",
+            "url": "populacoes-especiais/musculos-autonomia-terceira-idade.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "tendencias",
     "titulo": "Últimas tendências",
     "pagina": "tendencias.html",

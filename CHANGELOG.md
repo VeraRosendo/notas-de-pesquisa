@@ -38,6 +38,15 @@ Todas as mudanças relevantes deste site são registradas aqui, da mais recente 
 ## [Não lançado]
 - (mudanças em andamento entram aqui até serem publicadas)
 
+## 2026-12-06 (Populações Especiais)
+### Adicionado
+- Novo pilar "Populações Especiais" (populacoes-especiais.html), com link no cabeçalho de todas as páginas do site e categoria de cor própria (--c-pop, roxo-ameixa)
+- Primeiro texto do pilar, tema Idosos: "Força e equilíbrio depois dos 60: quatro grupos musculares que sustentam a autonomia no dia a dia" (populacoes-especiais/musculos-autonomia-terceira-idade.html), sobre tibial anterior, glúteo médio, força de preensão e flexores profundos do pescoço, com 5 referências (PURE/Lancet, Lanza 2022, Blomgren 2018, entre outras) e curadoria assinada por Manuela Havena Rosendo Lopes, com a pesquisa das fontes científicas creditada a Claude (Anthropic)
+- Entrada "populacoes-especiais" em js/mapa-dados.js, com o tema "Idosos"
+- sitemap.xml atualizado com as duas páginas novas
+### Alterado
+- README.md: pauta editorial atualizada com os próximos temas do pilar (crianças e adolescentes, pessoas com deficiência, doenças crônicas, gestantes)
+
 ## 2026-09-29
 ### Adicionado
 - Mapa do site na página inicial (seção "Mapa do site", âncora #menu-topo): linha em seis partes, na ordem Artigos, Fisiologia do Exercício, Mitos, Guias, Últimas tendências e Quem escreve; cada parte abre para mostrar temas e textos, todos clicáveis. Substitui o antigo menu de atalho dos artigos

@@ -35,6 +35,8 @@
   --c-gd-tint: #f7e2df;
   --c-fis: #0e7490;
   --c-fis-tint: #dff1f5;
+  --c-pop: #6b5b95;
+  --c-pop-tint: #ece9f5;
 }
 
 [data-cat="ef"]  { --accent: var(--c-ef);  --accent-tint: var(--c-ef-tint); }
@@ -48,6 +50,7 @@
 [data-cat="ev"]  { --accent: var(--c-ev);  --accent-tint: var(--c-ev-tint); }
 [data-cat="gd"]  { --accent: var(--c-gd);  --accent-tint: var(--c-gd-tint); }
 [data-cat="fis"] { --accent: var(--c-fis); --accent-tint: var(--c-fis-tint); }
+[data-cat="pop"] { --accent: var(--c-pop); --accent-tint: var(--c-pop-tint); }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
