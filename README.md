@@ -42,19 +42,6 @@ Para adicionar um novo artigo:
 4. Envie os arquivos atualizados para o GitHub (upload direto ou `git push`) — o Vercel republica o site automaticamente a cada atualização do repositório
 
 
-## Pauta editorial: temas a desenvolver
-
-Lacunas identificadas no mapeamento de 27/09/2026, a priorizar com os dados do Google Search Console e do Vercel Analytics:
-
-- Fisiologia do exercício: seção criada em 28/09/2026 (fisiologia.html); primeiro texto publicado, "O corpo em exercício funciona como um sistema integrado"
-- Emagrecimento e composição corporal (guia prático)
-- Exercício e doenças crônicas: hipertensão, diabetes tipo 2, obesidade, dor lombar crônica
-- Ciclo de vida: pós-parto, menopausa, crianças e adolescentes
-- Progressão de treino: periodização, controle de intensidade, dor muscular tardia, retorno após pausa, prevenção de lesões
-- Síntese do Guia de Atividade Física para a População Brasileira (Ministério da Saúde, 2021)
-- Trilhas por perfil na página inicial ("Estou começando", "Tenho mais de 60 anos", "Estou gestante", "Sou profissional ou estudante de EF")
-- Populações Especiais: pilar criado em 06/12/2026 (populacoes-especiais.html); primeiro texto publicado, sobre idosos. Próximos temas a desenvolver: crianças e adolescentes, pessoas com deficiência, pessoas com doenças crônicas (diabetes, hipertensão, obesidade), gestantes (cruzar com o artigo já existente sobre treinamento resistido na gestação)
-
 ## Como acrescentar um texto novo ao mapa
 
 1. Crie a página do texto normalmente (ex.: `fisiologia/novo-texto.html`), com os dois scripts do mapa antes de `</body>`, como nas demais páginas.
