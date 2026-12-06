@@ -129,6 +129,10 @@ var SITE_MAPA = [
   },
   {
     "id": "fisiologia",
+    "mitosRelacionados": [
+      { "titulo": "Mitos sobre metabolismo e energia", "url": "mitos.html#tema-metabolismo" },
+      { "titulo": "Mitos sobre o corpo como sistema", "url": "mitos.html#tema-corpo-sistema" }
+    ],
     "titulo": "Fisiologia do Exercício",
     "pagina": "fisiologia.html",
     "cor": "#0e7490",
@@ -297,6 +301,9 @@ var SITE_MAPA = [
     "pagina": "guias.html",
     "cor": "#b5443b",
     "descricao": "Orientação prática, apoiada nas diretrizes da área, para começar a treinar ou treinar melhor.",
+    "mitosRelacionados": [
+      { "titulo": "Mitos sobre treino e adaptação", "url": "mitos.html#tema-treino-adaptacao" }
+    ],
     "temas": [
       {
         "titulo": "Treino",
@@ -329,10 +336,6 @@ var SITE_MAPA = [
           {
             "titulo": "Como avaliar sua própria aptidão física, sem equipamento de laboratório",
             "url": "guias/avaliacao-fisica-em-casa.html"
-          },
-          {
-            "titulo": "Emagrecimento e composição corporal: o que a balança não mostra (e o que muda com as canetas)",
-            "url": "guias/emagrecimento-composicao-corporal.html"
           }
         ]
       },
@@ -396,6 +399,79 @@ var SITE_MAPA = [
     ]
   },
   {
+    "id": "emagrecimento",
+    "titulo": "Emagrecimento",
+    "pagina": "emagrecimento.html",
+    "cor": "#2f7fb5",
+    "descricao": "Tudo o que o site reúne sobre emagrecimento, com a saúde em primeiro lugar: composição corporal, exercício, medicamentos, pesquisa e os mitos mais comuns.",
+    "temas": [
+      {
+        "titulo": "Corpo, treino e medicamentos",
+        "ancora": "emagrecimento.html#tema-corpo-treino",
+        "cor": "#2f7fb5",
+        "itens": [
+          {
+            "titulo": "Emagrecimento e composição corporal: o que a balança não mostra (e o que muda com as canetas)",
+            "url": "guias/emagrecimento-composicao-corporal.html"
+          }
+        ]
+      },
+      {
+        "titulo": "Crianças e adolescentes",
+        "ancora": "emagrecimento.html#tema-criancas",
+        "cor": "#6a8f1f",
+        "itens": [
+          {
+            "titulo": "Excesso de peso em crianças de seis a nove anos em Porto Velho: o que mostram 800 medidas feitas nas escolas",
+            "url": "artigos/excesso-peso-criancas-porto-velho.html"
+          }
+        ]
+      },
+      {
+        "titulo": "Opinião",
+        "ancora": "emagrecimento.html#tema-opiniao",
+        "cor": "#6e4557",
+        "itens": [
+          {
+            "titulo": "Buscamos dieta, não exercício, para emagrecer, e isso tem um custo",
+            "url": "artigos/analise-dieta-versus-exercicio-emagrecimento.html"
+          }
+        ]
+      },
+      {
+        "titulo": "Mitos",
+        "ancora": "emagrecimento.html#tema-mitos",
+        "cor": "#a0522d",
+        "itens": [
+          {
+            "titulo": "Treinar na “zona de queima de gordura” emagrece mais",
+            "url": "mitos.html#mito-zona-queima"
+          },
+          {
+            "titulo": "Suar mais significa queimar mais gordura",
+            "url": "mitos.html#mito-suor"
+          },
+          {
+            "titulo": "Treinar em jejum queima mais gordura",
+            "url": "mitos.html#mito-jejum"
+          },
+          {
+            "titulo": "Quem usa caneta emagrecedora não precisa treinar",
+            "url": "mitos.html#mito-caneta-sem-treino"
+          },
+          {
+            "titulo": "Toda a massa magra perdida no emagrecimento é músculo",
+            "url": "mitos.html#mito-massa-magra-musculo"
+          },
+          {
+            "titulo": "Usar caneta é atalho de quem não tem força de vontade",
+            "url": "mitos.html#mito-caneta-atalho"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "populacoes-especiais",
     "titulo": "Populações Especiais",
     "pagina": "populacoes-especiais.html",
@@ -417,7 +493,7 @@ var SITE_MAPA = [
   },
   {
     "id": "tendencias",
-    "titulo": "Últimas tendências",
+    "titulo": "Em pauta",
     "pagina": "tendencias.html",
     "cor": "#2b6f8f",
     "descricao": "Congressos, mercado, grandes eventos, políticas públicas e análises: a área em movimento.",

@@ -291,6 +291,104 @@
     });
   }
 
+
+  /* ---------- 5. Menus suspensos do cabeçalho ---------- */
+  // Cada pilar do cabeçalho mostra seus temas (e, nos pilares menores, os textos).
+  // No computador abre ao passar o cursor; em qualquer aparelho, a setinha abre e fecha.
+  var LIMITE_ITENS = 10;
+
+  function montarMenusCabecalho() {
+    var links = document.querySelectorAll('.site-head-right .nav-link');
+    var paineis = [];
+
+    function fechar(m) { m.botao.setAttribute('aria-expanded', 'false'); m.painel.hidden = true; }
+    function abrir(m) {
+      paineis.forEach(function (o) { if (o !== m) fechar(o); });
+      m.botao.setAttribute('aria-expanded', 'true');
+      m.painel.hidden = false;
+      m.painel.classList.remove('alinha-direita');
+      m.painel.style.cssText = '--cor-pilar:' + m.cor;
+      if (window.innerWidth < 700) {
+        // Tela estreita: o painel ocupa a largura da tela, logo abaixo do item.
+        var c = m.caixa.getBoundingClientRect();
+        m.painel.style.cssText += ';position:fixed;left:12px;right:12px;width:auto;max-width:none;top:' + (c.bottom + 8) + 'px';
+        return;
+      }
+      var r = m.painel.getBoundingClientRect();
+      if (r.right > window.innerWidth - 8) m.painel.classList.add('alinha-direita');
+    }
+
+    Array.prototype.forEach.call(links, function (a, idx) {
+      var destino = semAncora(new URL(a.getAttribute('href'), location.href).href);
+      var parte = null;
+      SITE_MAPA.forEach(function (p) {
+        if (semAncora(link(p.pagina)) === destino && p.id !== 'artigos') parte = p;
+      });
+      if (!parte) return;
+
+      var mostrarItens = contar(parte) <= LIMITE_ITENS;
+      var idPainel = 'nav-painel-' + idx;
+      var painel = el('div', { class: 'nav-painel', id: idPainel, estilo: '--cor-pilar:' + parte.cor });
+      painel.hidden = true;
+      painel.appendChild(el('a', { class: 'np-todos', href: link(parte.pagina), texto: 'Ir para ' + parte.titulo }));
+
+      parte.temas.forEach(function (tema) {
+        painel.appendChild(el('a', { class: 'np-tema', href: link(tema.ancora), texto: tema.titulo, estilo: '--cor-tema:' + tema.cor }));
+        if (mostrarItens) {
+          var ul = el('ul');
+          itensDoTema(tema).forEach(function (it) {
+            ul.appendChild(el('li', null, [el('a', { href: link(it.url), texto: it.titulo })]));
+          });
+          painel.appendChild(ul);
+        }
+      });
+
+      if (parte.mitosRelacionados && parte.mitosRelacionados.length) {
+        painel.appendChild(el('p', { class: 'np-rotulo', texto: 'Mitos relacionados' }));
+        var ulm = el('ul');
+        parte.mitosRelacionados.forEach(function (it) {
+          ulm.appendChild(el('li', null, [el('a', { href: link(it.url), texto: it.titulo })]));
+        });
+        painel.appendChild(ulm);
+      }
+
+      var botao = el('button', {
+        type: 'button', class: 'nav-seta-botao', 'aria-expanded': 'false',
+        'aria-controls': idPainel, 'aria-label': 'Mostrar o conteúdo de ' + parte.titulo
+      });
+      var caixa = el('div', { class: 'nav-suspenso' });
+      a.parentNode.insertBefore(caixa, a);
+      caixa.appendChild(a);
+      caixa.appendChild(botao);
+      caixa.appendChild(painel);
+
+      var m = { botao: botao, painel: painel, caixa: caixa, timer: null, cor: parte.cor };
+      paineis.push(m);
+
+      botao.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (botao.getAttribute('aria-expanded') === 'true') fechar(m); else abrir(m);
+      });
+
+      if (window.matchMedia && window.matchMedia('(hover: hover)').matches) {
+        caixa.addEventListener('mouseenter', function () { clearTimeout(m.timer); abrir(m); });
+        caixa.addEventListener('mouseleave', function () {
+          m.timer = setTimeout(function () { fechar(m); }, 180);
+        });
+      }
+    });
+
+    document.addEventListener('click', function (e) {
+      paineis.forEach(function (m) { if (!m.caixa.contains(e.target)) fechar(m); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      paineis.forEach(function (m) {
+        if (m.botao.getAttribute('aria-expanded') === 'true') { fechar(m); m.botao.focus(); }
+      });
+    });
+  }
+
   /* ---------- Início ---------- */
   function iniciar() {
     var alvo = document.getElementById('mapa-site-linha');
@@ -298,6 +396,7 @@
     montarTrilha();
     montarMapaDaPagina();
     montarMenus();
+    montarMenusCabecalho();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);

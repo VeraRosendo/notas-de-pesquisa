@@ -12,6 +12,16 @@ Todas as mudanças relevantes deste site são registradas aqui, da mais recente 
 ## [Não lançado]
 - (mudanças em andamento entram aqui até serem publicadas)
 
+## 2026-12-06 (pilar Emagrecimento e cabeçalho)
+### Adicionado
+- Novo pilar "Emagrecimento" (emagrecimento.html), com o lema "Saúde em primeiro lugar", quatro temas (Corpo, treino e medicamentos; Crianças e adolescentes; Opinião; Mitos) e cor própria (--c-ema, azul #2f7fb5)
+- Menus suspensos no cabeçalho: cada pilar mostra seus temas (e os textos, nos pilares com até 12 itens) ao passar o cursor ou ao tocar na setinha; Fisiologia e Guias mostram também os mitos relacionados (js/mapa.js, campo "mitosRelacionados" em js/mapa-dados.js)
+- Página inicial: quadro "Mitos que a ciência já explicou", com três exemplos e link para o catálogo
+### Alterado
+- Cabeçalho de todas as páginas: Mitos sai do menu (a página continua no ar e no Mapa do site), entra Emagrecimento depois de Guias, "Últimas tendências" passa a se chamar "Em pauta" (o endereço tendencias.html continua o mesmo)
+- tendencias.html (Em pauta): texto de abertura reconhece os textos de opinião da Manuela
+- Guia de emagrecimento passa do pilar Guias para o pilar Emagrecimento (endereço mantido), com o lema no topo; guias.html ganha aviso apontando para o novo pilar
+
 ## 2026-12-06 (fotos e balança)
 ### Adicionado
 - Fotos da Manuela no laboratório do NUPEM/UFES em sobre.html e fisiologia.html (img/manuela-laboratorio-1 e -2, em JPG e WebP), legenda "A pesquisadora no laboratório do NUPEM", classe .foto-pagina em style.css
