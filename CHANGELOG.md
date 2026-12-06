@@ -12,6 +12,12 @@ Todas as mudanças relevantes deste site são registradas aqui, da mais recente 
 ## [Não lançado]
 - (mudanças em andamento entram aqui até serem publicadas)
 
+## 2026-12-06 (Artigos no cabeçalho)
+### Adicionado
+- Item "Artigos" no início do cabeçalho de todas as páginas (leva a index.html#artigos), com menu suspenso dos 10 artigos da Manuela por tema
+### Corrigido
+- js/mapa.js: pilares com âncora na página inicial passam a ser reconhecidos pelo endereço completo, para o "Mapa do site" não ganhar menu
+
 ## 2026-12-06 (revisão de pontuação)
 ### Alterado
 - Travessões trocados por vírgula, dois-pontos, ponto, ponto e vírgula ou parênteses, conforme a frase, em 9 resumos de artigos (pasta artigos/) e na página inicial; o site não tem mais travessões

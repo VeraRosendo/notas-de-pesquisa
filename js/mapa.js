@@ -319,10 +319,14 @@
     }
 
     Array.prototype.forEach.call(links, function (a, idx) {
-      var destino = semAncora(new URL(a.getAttribute('href'), location.href).href);
+      var alvo = new URL(a.getAttribute('href'), location.href).href;
       var parte = null;
       SITE_MAPA.forEach(function (p) {
-        if (semAncora(link(p.pagina)) === destino && p.id !== 'artigos') parte = p;
+        // Páginas com âncora (ex.: Artigos, na página inicial) precisam bater por inteiro;
+        // assim o "Mapa do site", que também fica na página inicial, não ganha menu.
+        var destinoP = link(p.pagina);
+        var bate = p.pagina.indexOf('#') > -1 ? destinoP === alvo : semAncora(destinoP) === semAncora(alvo);
+        if (bate) parte = p;
       });
       if (!parte) return;
 
