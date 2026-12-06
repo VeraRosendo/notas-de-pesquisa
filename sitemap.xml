@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://notas-de-pesquisa.vercel.app/guias.html</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -247,7 +247,12 @@
   </url>
   <url>
     <loc>https://notas-de-pesquisa.vercel.app/mitos.html</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://notas-de-pesquisa.vercel.app/guias/emagrecimento-composicao-corporal.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>

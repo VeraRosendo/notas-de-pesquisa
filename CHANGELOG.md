@@ -1,3 +1,9 @@
+## 2026-12-06
+### Adicionado
+- Novo guia "Emagrecimento e composição corporal: o que a balança não mostra (e o que muda com as canetas)" (guias/emagrecimento-composicao-corporal.html), no tema Aptidão física, com 11 referências e quadro de transparência sobre financiamento dos estudos
+- Três mitos novos no tema Emagrecimento de mitos.html: caneta sem treino, massa magra igual a músculo, caneta como atalho
+- Entradas correspondentes em guias.html, js/mapa-dados.js e sitemap.xml
+
 ## 2026-12-03
 ### Alterado
 - index.html: título e og:title trocam o travessão por barra vertical ("Notas de Pesquisa | Manuela Havena Rosendo Lopes")

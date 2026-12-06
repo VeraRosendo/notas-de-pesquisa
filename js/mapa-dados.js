@@ -232,6 +232,18 @@ var SITE_MAPA = [
           {
             "titulo": "Treinar em jejum queima mais gordura",
             "url": "mitos.html#mito-jejum"
+          },
+          {
+            "titulo": "Quem usa caneta emagrecedora não precisa treinar",
+            "url": "mitos.html#mito-caneta-sem-treino"
+          },
+          {
+            "titulo": "Toda a massa magra perdida no emagrecimento é músculo",
+            "url": "mitos.html#mito-massa-magra-musculo"
+          },
+          {
+            "titulo": "Usar caneta é atalho de quem não tem força de vontade",
+            "url": "mitos.html#mito-caneta-atalho"
           }
         ]
       },
@@ -317,6 +329,10 @@ var SITE_MAPA = [
           {
             "titulo": "Como avaliar sua própria aptidão física, sem equipamento de laboratório",
             "url": "guias/avaliacao-fisica-em-casa.html"
+          },
+          {
+            "titulo": "Emagrecimento e composição corporal: o que a balança não mostra (e o que muda com as canetas)",
+            "url": "guias/emagrecimento-composicao-corporal.html"
           }
         ]
       },
