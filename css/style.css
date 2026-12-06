@@ -431,6 +431,10 @@ h3.theme-heading:first-of-type {
 }
 
 .article-banner svg { height: 76px; width: auto; }
+/* Banner com ilustração maior (ex.: balança no guia de emagrecimento) */
+.article-banner--ilustra { height: 176px; }
+.article-banner--ilustra svg { height: 140px; max-width: 90%; }
+.entry-thumb svg.thumb-ilustra { max-width: 190px; }
 
 .article-head .venue {
   display: inline-block;
@@ -579,6 +583,8 @@ footer.site p.credits {
   .index-grid { grid-template-columns: 1fr; gap: 16px; }
   .article-banner { height: 100px; }
   .article-banner svg { height: 58px; }
+  .article-banner--ilustra { height: 132px; }
+  .article-banner--ilustra svg { height: 100px; }
 }
 
 a:focus-visible, button:focus-visible {
